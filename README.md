@@ -40,30 +40,30 @@ Exécuter le lanceur du projet défini dans le package.json
 
 Le projet permet de générer des réponses JSON en fonction des routes exécutées.
 
-**GET** **/**
+### **GET** **/**
 
 Permet de récupérer le message de bienvenue sur API
 
-**GET** **/message?cours=XXX&userId=YYY**
+### **GET** **/message?cours=XXX&userId=YYY**
 
 Permet de récupérer l'ensemble des messages pour un cours XXX(idCours) en connaissant l'utilisateur connecté YYY.
 
-**POST** **/message**
+### **POST** **/message**
 
 Permet de créer un message en renseignant les champs suivants dans la méthode POST :
 * texte = le texte du message
 * idCours = le nom du cours dans lequel le message se trouve
 * auteur = l'auteur du message
 
-**DELETE** **/message**
+### **DELETE** **/message**
 
 Permet de supprimer un message avec son idMessage dans la méthode DELETE.
 
-**POST** **/like**
+### **POST** **/like**
 
 Permet de "liker" un message en fournissant son idMessage et le userId de la personne connectée dans la méthode POST.
 
-**DELETE** **/like**
+### **DELETE** **/like**
 
 Permet de "disliker" (enlever le like) d'un message en fournissant son idMessage et le userId de la personne connectée dans la méthode DELETE.
 
