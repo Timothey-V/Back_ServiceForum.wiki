@@ -15,3 +15,15 @@ like FB, Twitter ou Reddit.
 utilisateur, à l’image d’un like FB, Twitter ou Reddit. A noter qu’il s’agit de supprimer un de mes « approuver »
 et non de « désapprouver ».
 
+## Exécution du projet
+
+Installer les dépendances du projet dans un dossier node_modules local.
+
+`npm install`
+
+Exécuter la construction du projet à partir du package.json.
+
+`npm run build `
+
+Exécuter le lanceur du projet défini dans le package.json
+`npm start`
